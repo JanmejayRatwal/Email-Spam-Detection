@@ -1,0 +1,12 @@
+pandas
+scikit-learn
+nltk
+requests
+
+# Tkinter is a system package, not a pip package.
+# On Debian/Ubuntu install it with:
+# sudo apt update && sudo apt install python3-tk
+# On Fedora install it with:
+# sudo dnf install python3-tkinter
+# On Arch install it with:
+# sudo pacman -S tk
